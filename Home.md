@@ -2,7 +2,7 @@
 
 ## Contents:
 ### Implementation howto
-* [System overview]()
+* [System overview](system_overview)
 * [Installing nodes]()
 * [Installing the collector]()
 * [Installing the webserver]()
@@ -13,6 +13,6 @@
 * [etc]()
 
 ### Misc.
-* [Where this is being used]()
+* [Where this is being used](in_action)
 
 Currently there's nothing much here, feel free to edit and get involved.

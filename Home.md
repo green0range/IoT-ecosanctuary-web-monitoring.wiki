@@ -13,6 +13,6 @@
 * [etc]()
 
 ### Misc.
-* [Where this is being used](in_action)
+* [Where this is being used](In-Action)
 
 Currently there's nothing much here, feel free to edit and get involved.
